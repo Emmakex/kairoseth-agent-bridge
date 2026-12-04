@@ -1,5 +1,14 @@
 # Agent Bridge
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Execution and integration layer for AI agents connecting to business systems.
+>
+> **ES:** Capa de ejecución e integración de agentes de IA con sistemas empresariales.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **Technical runtime behind Integración de agentes de IA / AI Integration in Kairoseth Platform.**
 
 Agent Bridge is the execution and integration layer that safely exposes business systems to AI agents through a normalized tool contract.
